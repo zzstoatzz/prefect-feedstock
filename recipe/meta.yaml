@@ -1,5 +1,5 @@
 {% set name = "prefect" %}
-{% set version = "3.6.4" %}
+{% set version = "3.6.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 8fa7aeeb0ff85ee8bc4f2f04dc1caac9fdb99d46b64c0318beaf7ae95d21e186
+  sha256: 4b25335dc3e3beaf7635444252cf67181f3fdcb04f44c0061122f84458abde14
 
 build:
   noarch: python
